@@ -1,0 +1,101 @@
+
+# 01 - Linux Server Health Monitoring & Automation
+
+![Level](https://img.shields.io/badge/Level-Beginner-green)
+![Platform](https://img.shields.io/badge/Platform-Ubuntu-orange)
+![Language](https://img.shields.io/badge/Language-Bash-blue)
+![Status](https://img.shields.io/badge/Status-In_Progress-yellow)
+
+## Project Overview
+
+This project automates Linux server health monitoring using Bash scripting and Cron jobs.
+
+The objective is to monitor server resources, generate health reports and automate routine system administration tasks.
+
+## Project Objectives
+
+- Monitor CPU utilization and load
+- Monitor RAM utilization
+- Monitor disk space usage
+- Check server uptime
+- Generate automated health reports
+- Maintain monitoring logs
+- Schedule monitoring using Cron
+
+## Technologies Used
+
+- Ubuntu 24.04
+- Linux
+- Bash Scripting
+- Cron
+- Git & GitHub
+
+## Project Architecture
+
+```text
+Linux Server
+     |
+     v
+Bash Monitoring Script
+     |
+     v
+CPU | RAM | Disk | Uptime
+     |
+     v
+Health Report
+     |
+     v
+Log File
+```
+
+## Project Structure
+
+```text
+01-Linux-Automation/
+├── README.md
+├── scripts/
+│   └── server-monitor.sh
+├── logs/
+└── screenshots/
+```
+
+## Prerequisites
+
+- Ubuntu Linux Server
+- Bash Shell
+- Cron Service
+- Git
+
+## Implementation Steps
+
+1. Prepare the Ubuntu server.
+2. Create the monitoring script.
+3. Execute and validate the script.
+4. Configure automated scheduling using Cron.
+5. Verify generated logs.
+6. Document the results.
+
+## Learning Outcomes
+
+- Linux system administration
+- Bash scripting
+- Server resource monitoring
+- Task automation
+- Cron job scheduling
+- Log management
+- GitHub version control
+
+## Project Status
+
+- [ ] Server preparation
+- [ ] Monitoring script development
+- [ ] Script execution and testing
+- [ ] Cron job configuration
+- [ ] Log verification
+- [ ] Screenshot documentation
+
+## Author
+
+**Harshad Nikam**
+
+DevOps | Linux Administration | Automation
