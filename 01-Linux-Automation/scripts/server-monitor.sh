@@ -189,8 +189,8 @@ EOF
 # -------- SEND EMAIL --------
 
 {
-echo "To: harshadn145@gmail.com"
-echo "From: harshadn9796@gmail.com"
+echo "To: $TO_EMAIL"
+echo "From: $FROM_EMAIL"
 echo "Subject: [$STATUS] Server Health Report - $HOSTNAME"
 echo "MIME-Version: 1.0"
 echo "Content-Type: text/html; charset=UTF-8"
