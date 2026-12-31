@@ -7,7 +7,7 @@ A collection of hands-on DevOps projects covering automation, CI/CD, cloud infra
 
 **Level:** Beginner
 
-**Status:** In Progress
+**Status:** Completed
 
 ### Project Objective
 
