@@ -37,8 +37,12 @@ DevOps-Projects/
 ├── README.md
 └── 01-Linux-Automation/
     ├── README.md
-    └── scripts/
-        └── server-monitor.sh
+    ├── scripts/
+    │   └── server-monitor.sh
+    └── screenshots/
+        ├── 01-email-report.png
+        ├── 02-cron-configuration.png
+        └── 03-github-repository.png
 ```
 
 ### Learning Outcomes
@@ -49,18 +53,6 @@ DevOps-Projects/
 - Server health monitoring
 - Log management
 - GitHub repository management
-
-## Future Projects
-
-- PostgreSQL Backup Automation
-- Docker Application
-- Jenkins CI/CD Pipeline
-- Ansible Automation
-- Prometheus & Grafana
-- Kubernetes
-- Terraform
-- Argo CD
-- End-to-End DevOps
 
 ## Author
 
